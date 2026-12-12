@@ -1,0 +1,21 @@
+# Dependencies and builds
+node_modules/
+dist/
+build/
+.next/
+
+# Secrets
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+
+# WhatsApp login session and local app data — private, never commit
+whatsapp-auth/
+/College Assistant/data/

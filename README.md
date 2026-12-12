@@ -203,3 +203,10 @@ college-ai-assistant/
 ## License
 
 Apache-2.0 — see individual file headers.
+
+---
+
+### Author
+
+**Pranav Machireddy** — B.Tech Computer Science and Engineering, Amrita Vishwa Vidyapeetham  
+[Portfolio](https://pranav-machireddy.netlify.app) · [LinkedIn](https://www.linkedin.com/in/pranav-machireddy-554163311) · [GitHub](https://github.com/Pranava-M)
